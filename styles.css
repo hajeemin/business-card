@@ -7,7 +7,12 @@ body {
     */
     font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
-
+.container {
+    width: 430px;
+    /* height: 270px; */
+    margin: 50px auto;
+    /* overflow: visible; */
+}
 
 .avatar {
     width: 150px;
@@ -34,8 +39,12 @@ body {
     border-radius: 30px;
     box-shadow: 
         /* 5px 5px 10px rgba(255, 255, 0, 1), 옐로우*/
-    3px 3px 7px purple;
-        8px 8px 10px ;
+    3px 3px 7px rebeccapurple,
+    -1px -1px 1px cyan;
+    
+    box-sizing: border-box;
+    width: 100%;
+
         
     /* border:2px solid blue;
     border-right: 5px solid navy;
@@ -64,6 +73,9 @@ body {
     color: orangered;
     border: 8px dotted white;
     position: relative;
+    
+    box-sizing: border-box;
+    width: 100%;
 }
 
 .container:hover .card {
@@ -92,6 +104,7 @@ body {
     color: greenyellow;
     animation: sparkle 0.1s infinite alternate;
     padding-bottom: 10px;
+    pointer-events: none;
 }
 @keyframes sparkle {
     0% {
