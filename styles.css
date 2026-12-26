@@ -1,148 +1,78 @@
 body {
-    margin: 20px;
-    /*
-    Challenge:
-    Find a web safe font you like, and add it 
-    to your card.
-    */
+    margin: 40px;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-}
-.container {
-    width: 430px;
-    /* height: 270px; */
-    margin: 50px auto;
-    /* overflow: visible; */
+    align-items: center;
 }
 
-.avatar {
+.photo {
+    position: relative;
     width: 150px;
-    border-radius: 100px;
+    height: auto;
+    border-radius: 50%;
     border-bottom: 4px solid greenyellow;
     border-right: 4px solid greenyellow;
-    /* box-shadow: -2px -5px 1px yellow; */
+}
+
+.avatar,
+.avatar2 {
+    width: 100%;
+    border-radius: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+}
+
+.avatar2 {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    border-bottom: 4px solid yellow;
+    border-right: 4px solid yellow;
+}
+
+.card:hover .avatar2 {
+    opacity: 1;
 }
 
 .card {
     width: 400px;
+    height: 180px;
     margin: 0 auto;
-    padding: 20px;
+    padding: 19px;
     display: flex;
     justify-content: space-around;
     align-items: center;
     text-align: center;
-    background: white;
+    background: rgb(242, 242, 242);
     color: orangered;
-    /* border-right: 2px solid rgba(0, 0, 0, 0.7);
-    border-bottom: 2px solid rgba(0, 0, 0, 0.7); */
-    /* border-top: 2px solid mediumpurple;
-    border-left: 3px solid mediumpurple; */
-    border-radius: 30px;
-    box-shadow: 
-        /* 5px 5px 10px rgba(255, 255, 0, 1), 옐로우*/
-    3px 3px 7px rebeccapurple,
-    -1px -1px 1px cyan;
-    
-    box-sizing: border-box;
-    width: 100%;
+    border: 1px dashed gainsboro;
+    border-radius: 15px;
 
-        
-    /* border:2px solid blue;
-    border-right: 5px solid navy;
-    border-bottom: 5px solid navy;
-    box-shadow: 5px 5px 10px yellow;
-   
-    border-radius: 10px; */
-   
-   
-    /* border-right: 1px solid silver;
-    border-bottom: 1px solid silver;
-    box-shadow: 3px 3px 100px yellow;
-    border-radius: 5px; */
     /* border-bottom: 2px solid lightgrey; */
     /* border: 2px solid ; */
-}
-.card2 {
-    display: none;
-    width: 400px;
-    margin: 0 auto;
-    padding: 20px;
-    justify-content: space-around;
-    align-items: center;
-    text-align: center;
-    background: black;
-    color: orangered;
-    border: 8px dotted white;
-    position: relative;
-    
-    box-sizing: border-box;
-    width: 100%;
+    box-shadow: 
+        -50px -50px 200px  rgba(255, 245, 184, 0.685),
+        /* -50px -50px 200px  rgb(255, 255, 0, 0.2), */
+        2px 2px 1px  rgb(76, 77, 117, 0),
+        50px 50px 100px  rgb(157, 193, 255,);
 }
 
-.container:hover .card {
-    display: none;
-}
 
-.container:hover .card2 {
-    display: flex;
-}
-
-.hover_avatar {
-    width: 200px;
-    height: 200px;
-    object-fit: cover;
-    display: block;
-
-}
-.hover_info {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-size: 100px;
-    text-align: center;
-    -webkit-text-stroke: 2px orangered;
-    color: greenyellow;
-    animation: sparkle 0.1s infinite alternate;
-    padding-bottom: 10px;
-    pointer-events: none;
-}
-@keyframes sparkle {
-    0% {
-        color: greenyellow;
-        /* -webkit-text-stroke: 2px orangered; */
-    }
-    100%{
-        color: yellow;
-        /* -webkit-text-stroke: 2px greenyellow; */
-    }
-} */
-
-.
-/* .card {
-    width: 400px;
-    margin: 0 auto;
-    padding: 20px;
-    display: flex;
-    justify-content: space-around;
-    align-items: center;
-    text-align: center;
-    background: black;
-    color: yellowgreen;
-    border: 5px dotted ;
-} */
-
-/* .card2 {
+.card:hover {
     animation: sparkle 0.1s infinite alternate;
      width: 400px;
+    height: 180px;
     margin: 0 auto;
-    padding: 20px;
+    padding: 12px;
     display: flex;
     justify-content: space-around;
     align-items: center;
     text-align: center;
-    background: black;
+    background: navy;
     color: yellow;
     border: 8px dotted ;
+    /* outline: 8px dotted ; */
 }
 @keyframes sparkle {
     0% {
@@ -151,7 +81,11 @@ body {
     100%{
         color: yellow
     }
-} */
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
 
 /*
 Stretch goals:
